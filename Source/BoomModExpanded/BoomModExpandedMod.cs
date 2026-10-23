@@ -44,11 +44,11 @@ internal class BoomModExpandedMod : Mod
     ///     The settings-window
     ///     For more info: https://rimworldwiki.com/wiki/Modding_Tutorials/ModSettings
     /// </summary>
-    /// <param name="rect"></param>
-    public override void DoSettingsWindowContents(Rect rect)
+    /// <param name="inRect"></param>
+    public override void DoSettingsWindowContents(Rect inRect)
     {
         var listing_Standard = new Listing_Standard();
-        listing_Standard.Begin(rect);
+        listing_Standard.Begin(inRect);
         listing_Standard.Gap();
         listing_Standard.Label("BME.explodefor.label".Translate(), -1,
             "BME.explodefor.tooltip".Translate());
@@ -69,7 +69,6 @@ internal class BoomModExpandedMod : Mod
             GUI.contentColor = Color.white;
         }
 
-        //listing_Standard.CheckboxLabeled("Natural causes", ref Settings.Naturally, "Don't explode when dying naturally");
         listing_Standard.End();
         Settings.Write();
     }

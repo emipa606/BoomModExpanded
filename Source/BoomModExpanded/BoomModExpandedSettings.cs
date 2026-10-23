@@ -10,7 +10,6 @@ internal class BoomModExpandedSettings : ModSettings
     public bool Medieval;
 
     public bool Slaughter;
-    //public bool Naturally = true;
 
     /// <summary>
     ///     Saving and loading the values
@@ -20,6 +19,5 @@ internal class BoomModExpandedSettings : ModSettings
         base.ExposeData();
         Scribe_Values.Look(ref Slaughter, "Slaughter");
         Scribe_Values.Look(ref Medieval, "Medival");
-        //Scribe_Values.Look(ref Naturally, "Naturally", true, false);
     }
 }

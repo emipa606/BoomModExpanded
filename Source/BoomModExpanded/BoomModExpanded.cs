@@ -6,7 +6,7 @@ using Verse;
 namespace BoomModExpanded;
 
 [StaticConstructorOnStartup]
-public class BoomModExpanded
+public static class BoomModExpanded
 {
     static BoomModExpanded()
     {
