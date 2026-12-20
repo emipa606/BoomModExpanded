@@ -5,7 +5,7 @@
   <BME.slaughter.label>Abattage</BME.slaughter.label>
   <BME.slaughter.tooltip>Explose à l'abattage</BME.slaughter.tooltip>
   <BME.medieval.label>Mêlée ou arme à distance médiévale</BME.medieval.label>
-  <BME.medieval.tooltip>Explose en mourant d'une attaque de mêlée ou à distance médiévale</BME.medieval.tooltip>
-  <BME.nothing.label>Bon, c'est gênant. Ce mod ne fait rien si aucune option n'est cochée...</BME.nothing.label>
+  <BME.medieval.tooltip>Explose quand il meurt d'une attaque au corps à corps ou d'une arme à distance médiévale</BME.medieval.tooltip>
+  <BME.nothing.label>Bon, c'est gênant. Le mod ne fait rien si vous ne cochez aucune option...</BME.nothing.label>
   <BME.version.label>Version du mod installée : {0}</BME.version.label>
 </LanguageData>
